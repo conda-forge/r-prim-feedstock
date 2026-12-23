@@ -3,7 +3,7 @@
 
 package:
   name: r-prim
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ac11ea4573e683f917fbe4b5c5757998983fb17e5037f1e9f842463ac93311f8
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
